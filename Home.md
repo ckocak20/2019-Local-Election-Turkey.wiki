@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<h1>Members</h1>
+<h1>Team Info</h1>
 <ul>
 	<li>Çağlar KOÇAK</li>
 	<li>Anıl DEĞİRMENCİ</li>
@@ -12,6 +12,9 @@
 
 <h1>Vision Statement</h1>
 <p>To obtain information from the internet through surveys and to estimate the results of 2019 local elections.</p>
+
+<h1>Domain Analysis</h1>
+<p>People can't get enough information about local elections. There are a few sites that provide information, but they do it sideways. We decided also to do it impartially.</p>
 
 <h1>UML Use Case Diagram</h1>
 <a href="https://ibb.co/M7p9S0H"><img src="https://i.ibb.co/KW7mhvg/data.jpg" alt="data" border="0"></a><br />
