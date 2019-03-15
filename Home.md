@@ -19,3 +19,16 @@
 <h1>Key Use Case</h1>
 
 First Look:
+<ul>
+	<li>Ask to Enrolls Survey.</li>
+	<li>Get Information but not register.</li>
+	<li>Then Customer can see results.</li>
+</ul>
+
+Registration:
+<ul>
+	<li>Before Survey.</li>
+	<li>Get Information and Personal Data.</li>
+	<li>Then Customer can see results.</li>
+	<li>Can be see detailed information.</li>
+</ul>
