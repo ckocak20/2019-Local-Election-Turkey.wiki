@@ -35,3 +35,6 @@ Registration:
 	<li>Then Customer can see results.</li>
 	<li>Can be see detailed information.</li>
 </ul>
+
+<h1>Architecture</h1>
+<p>Desktop application will be done.</p>
