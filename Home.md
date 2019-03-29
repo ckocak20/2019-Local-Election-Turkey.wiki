@@ -54,5 +54,5 @@ Registration:
 <li>Visual Studio Code for editing code.</li>
 </ul>
 <h1>UI Sketches</h1>
-<img src="https://dosya.co/x8q1136vikfg/HomePage.JPG.html" alt="home" border="0">
+<img src="https://ibb.co/kHcNcqF" alt="home" border="0">
 <img src="https://dosya.co/s42gcbz5ot9e/ChooseCity.JPG.html" alt="choose" border="0">
