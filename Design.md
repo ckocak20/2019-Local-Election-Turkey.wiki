@@ -102,3 +102,5 @@ Registration:
 <li>The user will be able to see general statistics.</li>
 <li>The user can continue operations with back or exit keys.</li>
 </ol>
+<h1>UML Class Diagram</h1>
+<a href="https://ibb.co/LgkH9cL"><img src="https://i.ibb.co/dpWxkVd/Class-Diagram.jpg" alt="Class-Diagram" border="0"></a>
