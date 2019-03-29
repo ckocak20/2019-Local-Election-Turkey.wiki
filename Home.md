@@ -54,8 +54,12 @@ Registration:
 <li>Visual Studio Code for editing code.</li>
 </ul>
 <h1>UI Sketches</h1>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/g9Cyhry/HomePage.jpg" alt="HomePage" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/j64n43F/Choose-City.jpg" alt="Choose-City" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/VNtPV9J/vote-Local.jpg" alt="vote-Local" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/xJc5nWf/voteCity.jpg" alt="voteCity" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/CKMj82L/Result-For-Local.jpg" alt="Result-For-Local" border="0"></a>
+<table>
+<tr>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/g9Cyhry/HomePage.jpg" alt="HomePage" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/j64n43F/Choose-City.jpg" alt="Choose-City" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/VNtPV9J/vote-Local.jpg" alt="vote-Local" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/xJc5nWf/voteCity.jpg" alt="voteCity" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/CKMj82L/Result-For-Local.jpg" alt="Result-For-Local" border="0"></a></td>
+</tr>
+</table>
