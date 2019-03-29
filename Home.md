@@ -54,5 +54,5 @@ Registration:
 <li>Visual Studio Code for editing code.</li>
 </ul>
 <h1>UI Sketches</h1>
-<a href="https://ibb.co/kHcNcqF"><img src="https://ibb.co/kHcNcqF" alt="home" border="0" /></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/g9Cyhry/HomePage.jpg" alt="HomePage" border="0"></a>
 
