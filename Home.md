@@ -65,3 +65,39 @@ Registration:
 <td><a href="https://imgbb.com/"><img src="https://i.ibb.co/CKMj82L/Result-For-Local.jpg" alt="Result-For-Local" border="0"></a></td>
 </tr>
 </table>
+
+<h1>Key Use Cases</h1>
+<h3>Main Screen:</h3>
+<ol>
+<li>User opens application.</li>
+<li>User has two options.</li>
+<li>First choice is vote and second option is results.</li>
+</ol>
+<ol>
+<h3>Vote: - 1</h3>
+<li>User click on the vote option.</li>
+<li>The user will choose the city.</li>
+<li>User will select city.</li>
+<li>Then he will choose his county.</li>
+<li>The user will select the OK option.</li>
+</ol>
+<ol>
+<h3>Vote: - 2</h3>
+<li>The first screen is for local selections.</li>
+<li>The user come across the local candidates.</li>
+<li>The user will select the person to vote.</li>
+<li>The user will click Finish button.</li>
+</ol>
+<ol>
+<h3>Vote: - 3</h3>
+<li>The second screen is for city selections.</li>
+<li>The user come across the city candidates.</li>
+<li>The user will select the person to vote.</li>
+<li>The user will click Next button.</li>
+</ol>
+<ol>
+<h3>Results</h3>
+<li>The most recent screen will be the results.</li>
+<li>The user will be able to see general statistics.</li>
+<li>The user can continue operations with back or exit keys.</li>
+</ol>
