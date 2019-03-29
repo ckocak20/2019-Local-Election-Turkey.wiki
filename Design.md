@@ -47,6 +47,7 @@ Registration:
 <h3>Datebase:</h3>
 <ul>
 <li>MSSql</li>
+<li>SQL database will keep the data used votes.</li>
 </ul>
 <h3> Other Tools:</h3>
 <ul>
