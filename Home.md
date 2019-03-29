@@ -37,14 +37,14 @@ Registration:
 </ul>
 
 <h1>Architecture</h1>
-<h3>Backend</h3>
+<h3>Backend:</h3>
 <ul>
 
 <li>C# .Net Framework</li>
 <li>Chart/Graph Library</li>
 <li>LiveCharts Library</li>
 </ul>
-<h3>Datebase</h3>
+<h3>Datebase:</h3>
 <ul>
 <li>MSSql</li>
 </ul>
