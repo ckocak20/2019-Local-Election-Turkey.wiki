@@ -48,3 +48,8 @@ Registration:
 <ul>
 <li>MSSql</li>
 </ul>
+<h3> Other Tools:</h3>
+<ul>
+<li>Git & Github for Source Control.</li>
+<li>Visual Studio Code for editing code.</li>
+</ul>
