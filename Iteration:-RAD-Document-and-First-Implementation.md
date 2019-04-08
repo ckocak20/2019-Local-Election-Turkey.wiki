@@ -31,4 +31,72 @@
 	<li><a href="https://www.w3schools.com/asp/webpages_examples.asp" rel="nofollow">https://www.w3schools.com/asp/webpages_examples.asp</a></li>
 	<li><a href="https://www.mysql.com/" rel="nofollow">https://www.mysql.com/</a></li>
 </ul>
+<h2>Overview</h2>
+<p>It can be used with data analysis and information programs aimed at the local election results in Turkey.</p>
 
+<h1>Current System</h1>
+<p>Exe-format desktop application developed with c # and with the program that collects data from the internet and stores it in the database.</p>
+
+<h1>Proposed system</h1>
+<h2>Overview</h2>
+<p>Separated into two parts. Functional Requirements and Non Functional Requirements</p>
+
+<h2>Functional Requirements</h2>
+<ul>
+	<li>This application can work on PC.</li>
+	<li>Users can view the statistics table without registration.</li>
+	<li>Users must create an account for vote.</li>
+</ul>
+
+<h2>Non Functional Requirements</h2>
+<h3>Usability</h3>
+<ul>
+	<li>Each user can register to the program with their mail address.</li>
+	<li>Users can fold in the voting process.</li>
+	<li>The program runs smoothly on every computer because the system does not require it.</li>
+</ul>
+<h3>Reliability</h3>
+<ul>
+	<li>All information during registration will be stored in the database.</li>
+	<li>It will never be seen who voted what.</li>
+	<li>Information will not be shared. All rights reserved.</li>
+</ul>
+<h3>Performance</h3>
+<ul>
+	<li>Works on all operating systems running Windows based and .exe.</li>
+	<li>Needs to internet.</li>
+</ul>
+<h3>Supportability</h3>
+<ul>
+	<li>It is supported by the database. No information leakage.</li>
+</ul>
+
+<h3>Interface</h3>
+<table>
+<tr>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/g9Cyhry/HomePage.jpg" alt="HomePage" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/j64n43F/Choose-City.jpg" alt="Choose-City" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/VNtPV9J/vote-Local.jpg" alt="vote-Local" border="0"></a></td>
+</tr>
+<tr>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/xJc5nWf/voteCity.jpg" alt="voteCity" border="0"></a></td>
+<td><a href="https://imgbb.com/"><img src="https://i.ibb.co/CKMj82L/Result-For-Local.jpg" alt="Result-For-Local" border="0"></a></td>
+</tr>
+</table>
+
+<h3>Legal</h3>
+<ul>
+	<li>Our company confirms that no information will be leaked.</li>
+	<li>All rights reserved.</li>
+</ul>
+
+<h2>System models</h2>
+<h3>Scenarios</h3>
+<p>View election results</p>
+<p>
+	<ul>
+		<li>The user clicks on the results.</li>
+		<li>City and district chooses</li>
+		<li>View the results on the incoming screen.</li>
+	</ul>
+</p>
