@@ -102,5 +102,5 @@ Registration:
 <li>The user can continue operations with back or exit keys.</li>
 </ol>
 
-<h3>Use Case Model<h3>
+<h1>Use Case Model<h1>
 <td><a href="https://imgbb.com/"><img src="https://i.ibb.co/Ht17p5r/UseCase.jpg" alt="UseCase" border="0"></a></td>
