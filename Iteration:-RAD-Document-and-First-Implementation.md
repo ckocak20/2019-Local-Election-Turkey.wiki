@@ -111,7 +111,7 @@
 	</ul>
 </p>
 
-<h1>Use Case Model<h1>
+<h2>Use Case Model<h2>
 <td><a href="https://imgbb.com/"><img src="https://i.ibb.co/Ht17p5r/UseCase.jpg" alt="UseCase" border="0"></a></td>
 
 <h3>Object Model</h3>
