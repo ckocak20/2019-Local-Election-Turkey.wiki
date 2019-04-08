@@ -100,3 +100,13 @@
 		<li>View the results on the incoming screen.</li>
 	</ul>
 </p>
+<p>Voting</p>
+<p>
+	<ul>
+		<li>User must be registered.</li>
+		<li>The registred user clicks on the vote.</li>
+		<li>City and district chooses.</li>
+		<li>First screen for Local Election Vote.</li>
+		<li>Second screen for City Election Vote.</li>
+	</ul>
+</p>
