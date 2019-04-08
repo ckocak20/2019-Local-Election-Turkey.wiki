@@ -101,7 +101,6 @@ Registration:
 <li>The user will be able to see general statistics.</li>
 <li>The user can continue operations with back or exit keys.</li>
 </ol>
-<ol>
+
 <h3>Use Case Model<h3>
 <td><a href="https://imgbb.com/"><img src="https://i.ibb.co/Ht17p5r/UseCase.jpg" alt="UseCase" border="0"></a></td>
-</ol>
