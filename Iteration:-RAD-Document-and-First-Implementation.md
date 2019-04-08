@@ -110,3 +110,11 @@
 		<li>Second screen for City Election Vote.</li>
 	</ul>
 </p>
+
+<h3>Use Case Model</h3>
+<h3>Object Model</h3>
+<a href="https://ibb.co/LgkH9cL"><img src="https://i.ibb.co/dpWxkVd/Class-Diagram.jpg" alt="Class-Diagram" border="0"></a>
+
+<h3>Dynamic Model</h3>
+
+<h1>Glossary</h1>
