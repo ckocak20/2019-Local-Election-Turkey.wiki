@@ -53,6 +53,7 @@ will be able to see general statisctics. The user can continue operations with b
 <td><a href="https://imgbb.com/"><img src="https://i.ibb.co/CKMj82L/Result-For-Local.jpg" alt="Result-For-Local" border="0"></a></td>
 </tr>
 </table>
+
 <h1>4.Subsystem Services</h1>
 <h2>4.1 Glossary</h2>
 <table border = "1">
@@ -76,3 +77,5 @@ will be able to see general statisctics. The user can continue operations with b
 </tr>
 
 </table>
+<h1>5.Database Design</h1>
+<a><img src="https://i.ibb.co/YdCmLkv/database.png" alt="database" border="1"></a><br />
