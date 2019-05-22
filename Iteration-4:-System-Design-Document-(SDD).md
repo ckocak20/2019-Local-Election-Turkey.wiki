@@ -91,3 +91,4 @@ will be able to see general statisctics. The user can continue operations with b
 <td><a href="https://ibb.co/hdrZtkv"><img src="https://i.ibb.co/hdrZtkv/p5.png" alt="p5" border="0"></a></td>
 </tr>
 </table>
+<p>(Still not complete)</p>
