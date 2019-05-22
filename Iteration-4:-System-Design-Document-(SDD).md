@@ -79,3 +79,15 @@ will be able to see general statisctics. The user can continue operations with b
 </table>
 <h1>5.Database Design</h1>
 <a><img src="https://i.ibb.co/YdCmLkv/database.png" alt="database" border="1"></a><br />
+<h1>GUI</h1>
+<table border = "2">
+<tr>
+<td><a href="https://ibb.co/XtYrQtT"><img src="https://i.ibb.co/XtYrQtT/p1.png" alt="p1" border="0"></a></td>
+<td><a href="https://ibb.co/TrWCtBx"><img src="https://i.ibb.co/TrWCtBx/p2.png" alt="p2" border="0"></a></td>
+<td><a href="https://ibb.co/D71JRZN"><img src="https://i.ibb.co/D71JRZN/p3.png" alt="p3" border="0"></a> </td>
+</tr>
+<tr>
+<td><a href="https://ibb.co/xgqVTXh"><img src="https://i.ibb.co/xgqVTXh/p4.png" alt="p4" border="0"></a> </td>
+<td><a href="https://ibb.co/hdrZtkv"><img src="https://i.ibb.co/hdrZtkv/p5.png" alt="p5" border="0"></a></td>
+</tr>
+</table>
